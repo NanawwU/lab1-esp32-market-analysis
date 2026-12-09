@@ -1,0 +1,29 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# 浏览器 profile（包含登录 cookies，不上传）
+.chromium_profile/
+.bu_profile/
+.bu_profile_2/
+.bu_profile_new/
+.bh_home/
+data/.jd_profile/
+data/.suning_profile/
+
+# 状态锁
+.env
+.tmall_state*
+.jd_state*
+*.lock
+Singleton*
+
+# 日志/缓存
+.log
+.gitlog/
+.DS_Store
+.screenshots/
+tmp/

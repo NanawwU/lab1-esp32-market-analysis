@@ -1,0 +1,15 @@
+﻿字段,类型,口径说明,来源
+sku,string,商品 ID,天猫商品页 URL 的 id 参数
+商品标题,string,商品标题,商品详情页 <title>
+总评价数,string,平台展示的评价总数（含模糊量词）,rate.tmall.com 聚合
+好评率,string,近 3 个月好评率文本,rate.tmall.com 聚合
+评论时间,datetime,评论发表日期,rate.tmall.com rateDate
+评论内容,string,评论正文，已脱敏,rate.tmall.com rateContent
+购买规格,string,买家所购 SKU 规格,rate.tmall.com auctionSku
+追评,string,追评正文，无则为空,rate.tmall.com appendComment
+有用数,int,该评论被标记有用的次数,rate.tmall.com useful
+评价数_数值,int,总评价数数值化（1万+ → 10000）,派生
+好评率_数值,float,好评率数值化（99.9% → 99.9）,派生
+内容长度,int,评论正文字符数,派生
+芯片型号,string,从购买规格提取的芯片系列,派生（正则）
+差评倾向,int,命中负向词表为 1，否则 0,派生（正则）
